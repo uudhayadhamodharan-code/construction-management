@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Construction Work Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+    <div class="logo">
+        <div class="logo-icon">
+            <i class="fa-solid fa-building"></i>
+        </div>
+
+        <div>
+            <h2>Build<span>Pro</span></h2>
+            <small>CMS</small>
+        </div>
+    </div>
+
+    <nav>
+
+        <a href="#" class="active">
+            <i class="fa-solid fa-chart-pie"></i>
+            Dashboard
+        </a>
+
+        <a href="#projects">
+            <i class="fa-solid fa-building"></i>
+            Projects
+        </a>
+
+        <a href="#workers">
+            <i class="fa-solid fa-helmet-safety"></i>
+            Workers
+        </a>
+
+        <a href="#tasks">
+            <i class="fa-solid fa-list-check"></i>
+            Tasks
+        </a>
+
+        <a href="#materials">
+            <i class="fa-solid fa-cubes"></i>
+            Materials
+        </a>
+
+        <a href="#budget">
+            <i class="fa-solid fa-wallet"></i>
+            Budget
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-file-lines"></i>
+            Documents
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-chart-line"></i>
+            Reports
+        </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+        <a href="#">
+            <i class="fa-solid fa-gear"></i>
+            Settings
+        </a>
+
+        <a href="#" class="logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </a>
+
+    </div>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+
+<main class="main">
+
+    <!-- TOP BAR -->
+
+    <header class="topbar">
+
+        <div>
+            <h1>Construction Dashboard</h1>
+            <p>Welcome back, Project Manager 👋</p>
+        </div>
+
+        <div class="top-actions">
+
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search...">
+            </div>
+
+            <button class="notification">
+                <i class="fa-solid fa-bell"></i>
+                <span>3</span>
+            </button>
+
+            <div class="profile">
+
+                <div class="profile-img">
+                    UR
+                </div>
+
+                <div>
+                    <strong>Udhay</strong>
+                    <small>Administrator</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- STATISTICS -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <div class="stat-icon blue">
+                <i class="fa-solid fa-building"></i>
+            </div>
+
+            <div>
+                <p>Total Projects</p>
+                <h2>24</h2>
+                <small class="positive">↑ 12% this month</small>
+            </div>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon orange">
+                <i class="fa-solid fa-spinner"></i>
+            </div>
+
+            <div>
+                <p>Active Projects</p>
+                <h2>12</h2>
+                <small class="positive">↑ 8% this month</small>
+            </div>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon green">
+                <i class="fa-solid fa-helmet-safety"></i>
+            </div>
+
+            <div>
+                <p>Workers</p>
+                <h2>186</h2>
+                <small class="positive">↑ 5% this month</small>
+            </div>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon purple">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+            </div>
+
+            <div>
+                <p>Total Budget</p>
+                <h2>₹2.4Cr</h2>
+                <small class="negative">↓ 4% remaining</small>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTENT GRID -->
+
+    <section class="dashboard-grid">
+
+
+        <!-- PROJECT PROGRESS -->
+
+        <div class="panel projects-panel" id="projects">
+
+            <div class="panel-header">
+
+                <div>
+                    <h2>Active Projects</h2>
+                    <p>Current construction progress</p>
+                </div>
+
+                <button class="view-btn">
+                    View All
+                </button>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="project-top">
+
+                    <div class="project-title">
+
+                        <div class="project-icon">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+
+                        <div>
+                            <h3>Green Valley Residence</h3>
+                            <p>Chennai • Residential</p>
+                        </div>
+
+                    </div>
+
+                    <span class="status progress">
+                        In Progress
+                    </span>
+
+                </div>
+
+
+                <div class="progress-info">
+                    <span>Overall Progress</span>
+                    <strong>78%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div style="width:78%"></div>
+                </div>
+
+                <div class="project-footer">
+
+                    <span>
+                        <i class="fa-regular fa-calendar"></i>
+                        Due: 25 Oct 2026
+                    </span>
+
+                    <span>
+                        ₹42L / ₹55L
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="project-top">
+
+                    <div class="project-title">
+
+                        <div class="project-icon">
+                            <i class="fa-solid fa-city"></i>
+                        </div>
+
+                        <div>
+                            <h3>Metro Commercial Complex</h3>
+                            <p>Madurai • Commercial</p>
+                        </div>
+
+                    </div>
+
+                    <span class="status planning">
+                        Planning
+                    </span>
+
+                </div>
+
+
+                <div class="progress-info">
+                    <span>Overall Progress</span>
+                    <strong>32%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div style="width:32%"></div>
+                </div>
+
+                <div class="project-footer">
+
+                    <span>
+                        <i class="fa-regular fa-calendar"></i>
+                        Due: 15 Dec 2026
+                    </span>
+
+                    <span>
+                        ₹28L / ₹90L
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="project-top">
+
+                    <div class="project-title">
+
+                        <div class="project-icon">
+                            <i class="fa-solid fa-hospital"></i>
+                        </div>
+
+                        <div>
+                            <h3>City Hospital Extension</h3>
+                            <p>Coimbatore • Healthcare</p>
+                        </div>
+
+                    </div>
+
+                    <span class="status completed">
+                        Completed
+                    </span>
+
+                </div>
+
+
+                <div class="progress-info">
+                    <span>Overall Progress</span>
+                    <strong>100%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div style="width:100%"></div>
+                </div>
+
+                <div class="project-footer">
+
+                    <span>
+                        <i class="fa-regular fa-calendar"></i>
+                        Completed
+                    </span>
+
+                    <span>
+                        ₹65L / ₹65L
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- TASKS -->
+
+        <div class="panel" id="tasks">
+
+            <div class="panel-header">
+
+                <div>
+                    <h2>Today's Tasks</h2>
+                    <p>Task management</p>
+                </div>
+
+                <button class="add-btn">
+                    + Add
+                </button>
+
+            </div>
+
+
+            <div class="task">
+
+                <div class="task-check completed-check">
+                    ✓
+                </div>
+
+                <div class="task-info">
+                    <h3>Foundation Inspection</h3>
+                    <p>Green Valley Residence</p>
+                </div>
+
+                <span class="task-time">
+                    09:00 AM
+                </span>
+
+            </div>
+
+
+            <div class="task">
+
+                <div class="task-check">
+                </div>
+
+                <div class="task-info">
+                    <h3>Electrical Installation</h3>
+                    <p>Metro Commercial Complex</p>
+                </div>
+
+                <span class="task-time">
+                    11:30 AM
+                </span>
+
+            </div>
+
+
+            <div class="task">
+
+                <div class="task-check">
+                </div>
+
+                <div class="task-info">
+                    <h3>Material Delivery</h3>
+                    <p>City Hospital Extension</p>
+                </div>
+
+                <span class="task-time">
+                    02:00 PM
+                </span>
+
+            </div>
+
+
+            <div class="task">
+
+                <div class="task-check">
+                </div>
+
+                <div class="task-info">
+                    <h3>Safety Inspection</h3>
+                    <p>Green Valley Residence</p>
+                </div>
+
+                <span class="task-time">
+                    04:00 PM
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECOND ROW -->
+
+    <section class="bottom-grid">
+
+
+        <!-- WORKERS -->
+
+        <div class="panel" id="workers">
+
+            <div class="panel-header">
+
+                <div>
+                    <h2>Workers</h2>
+                    <p>Team overview</p>
+                </div>
+
+                <button class="view-btn">
+                    View All
+                </button>
+
+            </div>
+
+
+            <div class="worker-list">
+
+                <div class="worker">
+
+                    <div class="worker-avatar">
+                        AK
+                    </div>
+
+                    <div>
+                        <h3>Arun Kumar</h3>
+                        <p>Site Engineer</p>
+                    </div>
+
+                    <span class="online">● Active</span>
+
+                </div>
+
+
+                <div class="worker">
+
+                    <div class="worker-avatar">
+                        RK
+                    </div>
+
+                    <div>
+                        <h3>Ravi Kumar</h3>
+                        <p>Electrician</p>
+                    </div>
+
+                    <span class="online">● Active</span>
+
+                </div>
+
+
+                <div class="worker">
+
+                    <div class="worker-avatar">
+                        SK
+                    </div>
+
+                    <div>
+                        <h3>Suresh Kumar</h3>
+                        <p>Supervisor</p>
+                    </div>
+
+                    <span class="offline">● Away</span>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- BUDGET -->
+
+        <div class="panel" id="budget">
+
+            <div class="panel-header">
+
+                <div>
+                    <h2>Budget Overview</h2>
+                    <p>Current financial status</p>
+                </div>
+
+            </div>
+
+
+            <div class="budget-circle">
+
+                <div>
+                    <strong>68%</strong>
+                    <span>Used</span>
+                </div>
+
+            </div>
+
+
+            <div class="budget-details">
+
+                <div>
+                    <span>Total Budget</span>
+                    <strong>₹2.40 Cr</strong>
+                </div>
+
+                <div>
+                    <span>Spent</span>
+                    <strong>₹1.63 Cr</strong>
+                </div>
+
+                <div>
+                    <span>Remaining</span>
+                    <strong>₹77 L</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MATERIALS -->
+
+        <div class="panel" id="materials">
+
+            <div class="panel-header">
+
+                <div>
+                    <h2>Material Stock</h2>
+                    <p>Current inventory</p>
+                </div>
+
+                <button class="view-btn">
+                    Manage
+                </button>
+
+            </div>
+
+
+            <div class="material">
+
+                <div class="material-icon">
+                    <i class="fa-solid fa-cubes"></i>
+                </div>
+
+                <div>
+                    <h3>Cement</h3>
+                    <p>320 Bags</p>
+                </div>
+
+                <span class="stock good">
+                    Good
+                </span>
+
+            </div>
+
+
+            <div class="material">
+
+                <div class="material-icon">
+                    <i class="fa-solid fa-grip-lines"></i>
+                </div>
+
+                <div>
+                    <h3>Steel</h3>
+                    <p>4.2 Tons</p>
+                </div>
+
+                <span class="stock good">
+                    Good
+                </span>
+
+            </div>
+
+
+            <div class="material">
+
+                <div class="material-icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+
+                <div>
+                    <h3>Bricks</h3>
+                    <p>1,200 Units</p>
+                </div>
+
+                <span class="stock low">
+                    Low
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Construction Work Management System
+        </p>
+
+        <p>
+            Developed by <strong>UDHAYADHAMODHARAN R</strong>
+        </p>
+
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
